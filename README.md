@@ -17,8 +17,8 @@ Computer Engineering Undergraduate | Computer Vision, Image Processing & Data Au
 
 ## Featured Projects
 
-- **Optical Mark Recognition** — A survey digitization prototype related to my internship experience at Turkish Red Crescent (Türk Kızılay). The public demo uses OpenCV to register photographed forms, score handwritten marks within template regions, and route ambiguous answers for review. [Repository](https://github.com/setenei/optical-mark-recognition)
-- **Instagram Store Collector** — A desktop data acquisition and validation tool that combines Playwright, SQLite, and openpyxl. It checks profile identity and workbook row ownership before applying structured updates. [Repository](https://github.com/setenei/instagram_store_collector)
+- **Optical Mark Recognition** — A survey digitization prototype related to my internship experience at Turkish Red Crescent (Türk Kızılay). I used classical computer vision and projective homography for document registration, followed by template-based mark recognition and ambiguity detection. The repository includes a reproducible synthetic evaluation. [Repository](https://github.com/setenei/optical-mark-recognition)
+- **Instagram Store Collector** — A Python desktop tool for automated data acquisition and structured processing. It verifies profile identity and Excel row ownership before updates. Offline regression tests cover the data-integrity rules. [Repository](https://github.com/setenei/instagram_store_collector)
 
 ## Technical Skills
 
